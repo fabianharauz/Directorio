@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\DataBase",
+    "\\Homepage",
+    "\\Homepage\\Logica",
+    "\\Login",
+    "\\Login\\DBHelp",
+    "\\Perfil",
+    "\\Perfil\\Logica",
+    "\\Perfil\\Modelos"
+  ],
+  "SelectedNode": "\\Login\\LoginDirectory.cs",
+  "PreviewInSolutionExplorer": false
+}
